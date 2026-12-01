@@ -1,0 +1,31 @@
+# Exclude reports and large raw datasets (> 100 MB GitHub limit)
+*.pdf
+data/raw/*.txt
+data/raw/*.csv
+data/raw/*.zip
+
+# Exclude backup / scratch scripts
+src/*_backup.py
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+
+# Spark & Hadoop runtime artifacts
+metastore_db/
+derby.log
+spark-warehouse/
+checkpoint/
+
+# Environment & OS files
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

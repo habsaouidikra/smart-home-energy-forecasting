@@ -1,0 +1,8 @@
+# Smart Home Energy - Python Host Dependencies
+# Host environment dependencies for the IoT simulator and Streamlit Dashboard
+
+streamlit>=1.30.0
+pandas>=2.0.0
+pymongo>=4.6.0
+kafka-python>=2.0.2
+numpy>=1.24.3
